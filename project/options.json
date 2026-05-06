@@ -1,0 +1,282 @@
+{
+    "Electric": {
+        "Ampere": [
+            "Magnus EX",
+            "Zeal EX"
+        ],
+        "Ather": [
+            "450 Plus",
+            "450X"
+        ],
+        "Bajaj": [
+            "Chetak Premium",
+            "Chetak Urbane"
+        ],
+        "Hero Electric": [
+            "NYX HX",
+            "Optima CX",
+            "Photon"
+        ],
+        "Okinawa": [
+            "Praise Pro",
+            "Ridge+",
+            "iPraise+"
+        ],
+        "Ola Electric": [
+            "S1",
+            "S1 Air",
+            "S1 Pro"
+        ],
+        "Pure EV": [
+            "EPluto 7G",
+            "ETrance Neo"
+        ],
+        "Revolt": [
+            "RV300",
+            "RV400"
+        ],
+        "Simple Energy": [
+            "Simple One"
+        ],
+        "TVS": [
+            "iQube",
+            "iQube ST"
+        ]
+    },
+    "Fuel": {
+        "Bajaj": [
+            "Avenger 220",
+            "CT 100",
+            "CT 110",
+            "Dominar 250",
+            "Dominar 400",
+            "Platina 100",
+            "Platina 110",
+            "Pulsar 125",
+            "Pulsar 150",
+            "Pulsar 180",
+            "Pulsar 220F",
+            "Pulsar N150",
+            "Pulsar N160",
+            "Pulsar NS160",
+            "Pulsar NS200",
+            "Pulsar RS200"
+        ],
+        "Hero": [
+            "Glamour",
+            "HF Deluxe",
+            "Ignitor",
+            "Karizma XMR",
+            "Karizma ZMR",
+            "Passion Plus",
+            "Passion Pro",
+            "Splendor Plus",
+            "Super Splendor",
+            "Xpulse 200",
+            "Xtreme 160R",
+            "Xtreme 200S"
+        ],
+        "Honda": [
+            "Activa 6G",
+            "CB200X",
+            "CB300R",
+            "CB350",
+            "CB500X",
+            "CB650R",
+            "CBR1000RR",
+            "CBR650R",
+            "Hornet 2.0",
+            "H\u2019ness CB350",
+            "Livo",
+            "SP 125",
+            "Shine",
+            "Unicorn"
+        ],
+        "Jawa": [
+            "Jawa 42",
+            "Perak"
+        ],
+        "KTM": [
+            "Duke 125",
+            "Duke 200",
+            "Duke 250",
+            "Duke 390",
+            "RC 125",
+            "RC 200",
+            "RC 390",
+            "Super Duke 1290"
+        ],
+        "Kawasaki": [
+            "Ninja 300",
+            "Ninja 400",
+            "Ninja 650",
+            "Ninja ZX-10R",
+            "Ninja ZX-4R",
+            "Ninja ZX-6R",
+            "Versys 650",
+            "Z400",
+            "Z650",
+            "Z900"
+        ],
+        "Royal Enfield": [
+            "Bullet 350",
+            "Classic 350",
+            "Continental GT 650",
+            "Himalayan",
+            "Hunter 350",
+            "Interceptor 650",
+            "Meteor 350",
+            "Shotgun 650",
+            "Super Meteor 650"
+        ],
+        "Suzuki": [
+            "Access 125",
+            "Burgman Street",
+            "GSX-R1000",
+            "GSX-S1000",
+            "GSX-S750",
+            "Gixxer",
+            "Gixxer 155",
+            "Gixxer 250",
+            "Gixxer SF",
+            "Gixxer SF 250",
+            "Hayabusa",
+            "V-Strom SX"
+        ],
+        "TVS": [
+            "Apache RR 310",
+            "Apache RTR 160",
+            "Apache RTR 180",
+            "Apache RTR 200",
+            "Jupiter",
+            "Raider 125",
+            "Ronin",
+            "Sport",
+            "Star City Plus"
+        ],
+        "Yamaha": [
+            "FZ-S",
+            "FZ-X",
+            "Fascino",
+            "Fazer 25",
+            "MT-03",
+            "MT-15",
+            "R15 V4",
+            "R3",
+            "YZF R1",
+            "YZF R7"
+        ],
+        "BMW": [
+            "F750GS",
+            "F850GS",
+            "F900R",
+            "F900XR",
+            "G310GS",
+            "G310R",
+            "R1250GS",
+            "S1000R",
+            "S1000RR"
+        ],
+        "Harley-Davidson": [
+            "Breakout",
+            "Fat Boy",
+            "Forty-Eight",
+            "Iron 883",
+            "Road Glide",
+            "Road King",
+            "Street 750",
+            "Street Glide",
+            "Street Rod"
+        ],
+        "Ducati": [
+            "Diavel",
+            "Monster",
+            "Multistrada",
+            "Panigale V2",
+            "Panigale V4",
+            "Scrambler Icon",
+            "Streetfighter V4",
+            "XDiavel"
+        ],
+        "Triumph": [
+            "Bonneville T100",
+            "Bonneville T120",
+            "Rocket 3",
+            "Speed Triple",
+            "Street Triple",
+            "Tiger 1200",
+            "Tiger 900"
+        ],
+        "Aprilia": [
+            "RS 457",
+            "RS 660",
+            "RSV4",
+            "Tuono 660",
+            "Tuono V4"
+        ],
+        "Benelli": [
+            "Leoncino 500",
+            "TNT 300",
+            "TNT 600",
+            "TRK 502"
+        ],
+        "CFMoto": [
+            "300NK",
+            "650MT",
+            "650NK"
+        ],
+        "MV Agusta": [
+            "Brutale",
+            "F3"
+        ],
+        "Indian": [
+            "Chief",
+            "FTR",
+            "Scout"
+        ]
+    },
+    "models": [
+        "2018 ABS",
+        "2018 BS6",
+        "2018 Disc",
+        "2018 Drum",
+        "2019 ABS",
+        "2019 BS6",
+        "2019 Disc",
+        "2019 Drum",
+        "2020 ABS",
+        "2020 BS6",
+        "2020 Disc",
+        "2020 Drum",
+        "2021 ABS",
+        "2021 BS6",
+        "2021 Disc",
+        "2021 Drum",
+        "2021 Model",
+        "2022 ABS",
+        "2022 BS6",
+        "2022 Disc",
+        "2022 Drum",
+        "2022 Model",
+        "2023 ABS",
+        "2023 BS6",
+        "2023 Disc",
+        "2023 Drum",
+        "2023 Model",
+        "2024 ABS",
+        "2024 BS6",
+        "2024 Disc",
+        "2024 Drum",
+        "2024 Model",
+        "2025 ABS",
+        "2025 BS6",
+        "2025 Disc",
+        "2025 Drum",
+        "2025 Model",
+        "2026 ABS",
+        "2026 BS6",
+        "2026 Disc",
+        "2026 Drum",
+        "2026 Model"
+    ]
+}

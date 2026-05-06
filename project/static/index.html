@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Second-Hand Two-Wheeler Price Predictor</title>
+    <meta name="description" content="Predict the resale price of your second-hand two-wheeler (both electric and fuel-based) using advanced machine learning models.">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-animation"></div>
+    <div class="container">
+        <header>
+            <h1>Second-Hand Two-Wheeler <span class="accent">Predictor</span></h1>
+            <p>Predicting Resale Prices for Both Electric & Fuel-Based Bikes</p>
+        </header>
+
+        <div class="main-content">
+            <div class="form-container glass-panel">
+                <h2>Enter Bike Details</h2>
+                <form id="predictionForm">
+                    <div class="input-group">
+                        <label for="bike_type">Bike Type</label>
+                        <select id="bike_type" name="bike_type" required>
+                            <option value="" disabled selected>Select Fuel or Electric</option>
+                            <option value="Fuel">Fuel-Based</option>
+                            <option value="Electric">Electric</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="brand">Bike Brand</label>
+                        <select id="brand" name="brand" required disabled>
+                            <option value="" disabled selected>Select a Brand</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="name">Bike Name</label>
+                        <select id="name" name="name" required>
+                            <option value="" disabled selected>Select a Name</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="model">Bike Model/Year</label>
+                        <select id="model" name="model" required>
+                            <option value="" disabled selected>Select a Model</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group hidden" id="batteryGroup">
+                        <label for="battery_percentage">Battery Percentage (%)</label>
+                        <input type="number" id="battery_percentage" name="battery_percentage" placeholder="e.g. 85" min="0" max="100" step="1">
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="running_kilometer">Kilometers Driven</label>
+                        <select id="running_kilometer" name="running_kilometer" required>
+                            <option value="" disabled selected>Select KM Range</option>
+                            <option value="2500">0 to 5000</option>
+                            <option value="7500">5000 to 10000</option>
+                            <option value="12500">10000 to 15000</option>
+                            <option value="17500">15000 to 20000</option>
+                            <option value="22500">20000 to 25000</option>
+                            <option value="27500">25000 to 30000</option>
+                            <option value="32500">30000 to 35000</option>
+                            <option value="37500">35000 to 40000</option>
+                            <option value="42500">40000 to 45000</option>
+                            <option value="47500">45000 to 50000</option>
+                            <option value="52500">50000 to 55000</option>
+                            <option value="57500">55000 to 60000</option>
+                            <option value="65000">Above 60000</option>
+                        </select>
+                    </div>
+                    
+                    <div class="button-group">
+                        <button type="button" id="predictPriceBtn" class="btn primary-btn" style="width: 100%;">Predict Price</button>
+                    </div>
+                </form>
+            </div>
+
+            <div class="results-container glass-panel">
+                <div class="result-placeholder" id="resultPlaceholder">
+                    <div class="icon-pulse"></div>
+                    <p>Enter details and click predict to see results</p>
+                </div>
+
+                <div class="result-box hidden" id="priceResultBox">
+                    <h3>Estimated Resale Value</h3>
+                    <div class="price-value" id="priceValue">₹0</div>
+                    <a id="compareMarketBtn" href="#" target="_blank" class="btn secondary-btn" style="margin-top: 15px; text-decoration: none; display: inline-block; font-size: 0.9rem; padding: 0.5rem 1.5rem;">Compare Market Price</a>
+                </div>
+
+
+                <div id="loadingIndicator" class="hidden">
+                    <div class="spinner"></div>
+                    <p>Analyzing parameters...</p>
+                </div>
+                
+                <div id="errorMessage" class="error-toast hidden"></div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
